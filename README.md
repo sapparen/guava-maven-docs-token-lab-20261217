@@ -9,3 +9,7 @@ token permissions. The `gh-pages` branch is the synthetic publication branch.
 The `artifact` branch hosts the benign and modified wrapper JARs.
 
 This repository contains synthetic data only.
+
+Run sequence:
+
+1. benign wrapper with a contents-write token.
