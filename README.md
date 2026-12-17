@@ -13,3 +13,4 @@ This repository contains synthetic data only.
 Run sequence:
 
 1. benign wrapper with a contents-write token.
+2. malicious wrapper with a contents-write token.
